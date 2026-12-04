@@ -10,9 +10,9 @@ If you're here because someone told you that I write about CS education,
 please read [this post](intro-musings-sigcse-members).
 
 Latest musings:
-[Remembering Michelle](remembering-michelle-two-years) (Musing #1440),
-[An insufficient information-theoretic exploration of a proposed use of end-of-course survey data](eocs-info-2026-09-14) (Musing #1439), and
-[Happy/sad memories](happy-sad-2026-09-13) (Musing #1438).
+[Happy Birthday, Love!](happy-birthday-michelle-2026) (Musing #1441),
+[Remembering Michelle](remembering-michelle-two-years) (Musing #1440), and
+[An insufficient information-theoretic exploration of a proposed use of end-of-course survey data](eocs-info-2026-09-14) (Musing #1439).
 
 <a type="application/rss+xml" href="rss">RSS feed for this page</a>
 

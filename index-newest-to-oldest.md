@@ -1,6 +1,10 @@
 Musings, from newest to oldest
 ==============================
 
+## 1441-1450
+
+[Happy Birthday, Love!](happy-birthday-michelle-2026) (Musing #1441)  
+
 ## 1431-1440
 
 [Remembering Michelle](remembering-michelle-two-years) (Musing #1440)  

@@ -1866,3 +1866,7 @@ Essay #142 was about Web accessibility, focusing on a particular Web site.
 [Happy/sad memories](happy-sad-2026-09-13) (Musing #1438)  
 [An insufficient information-theoretic exploration of a proposed use of end-of-course survey data](eocs-info-2026-09-14) (Musing #1439)  
 [Remembering Michelle](remembering-michelle-two-years) (Musing #1440)  
+
+## 1441-1450
+
+[Happy Birthday, Love!](happy-birthday-michelle-2026) (Musing #1441)  

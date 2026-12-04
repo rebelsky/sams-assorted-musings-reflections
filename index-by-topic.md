@@ -5132,6 +5132,10 @@ _A place to gather musings related to my wife, Michelle S. Rebelsky._
 
 > She was wonderful.
 
+[Happy Birthday, Love!](happy-birthday-michelle-2026) (Musing #1441)
+
+> I hope it's a great one.
+
 Triennial reviews
 -----------------
 
