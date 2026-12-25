@@ -489,6 +489,10 @@ be found in [the list of musings on writing](index-on-writing)._
 
 > Too many plans, too little time.
 
+[Resuming writing?](resuming-writing-2026-12-24) (Musing #1442)
+
+> I hope so.
+
 Monthly reflections
 -------------------
 

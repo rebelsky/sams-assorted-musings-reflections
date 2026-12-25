@@ -3,6 +3,7 @@ Musings, from newest to oldest
 
 ## 1441-1450
 
+[Resuming writing?](resuming-writing-2026-12-24) (Musing #1442)  
 [Happy Birthday, Love!](happy-birthday-michelle-2026) (Musing #1441)  
 
 ## 1431-1440

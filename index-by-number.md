@@ -1870,3 +1870,4 @@ Essay #142 was about Web accessibility, focusing on a particular Web site.
 ## 1441-1450
 
 [Happy Birthday, Love!](happy-birthday-michelle-2026) (Musing #1441)  
+[Resuming writing?](resuming-writing-2026-12-24) (Musing #1442)  
